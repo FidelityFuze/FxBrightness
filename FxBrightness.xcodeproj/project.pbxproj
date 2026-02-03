@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 50;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -25,6 +25,7 @@
 		D6CB87E7227BA69200D62141 /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A2AAD4D22135F6D000B27138 /* Accelerate.framework */; };
 		D6CB87E8227BA69D00D62141 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A2AAD4D02135F6D000B27138 /* AppKit.framework */; };
 		D6CB87EA227BA71200D62141 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A2AAD4C32135F6D000B27138 /* Cocoa.framework */; };
+		F61433752F325741005D5B3D /* RenderPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = F61433742F32573D005D5B3D /* RenderPipeline.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -94,7 +95,13 @@
 		A2BAE1DE213752E4002D9451 /* FxMTLDeviceCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FxMTLDeviceCache.swift; path = "XPC Service/FxMTLDeviceCache.swift"; sourceTree = "<group>"; };
 		A2BAE1E0213853F2002D9451 /* PAETileableRemoteBrightnessShaderTypes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = PAETileableRemoteBrightnessShaderTypes.h; path = "XPC Service/PAETileableRemoteBrightnessShaderTypes.h"; sourceTree = "<group>"; };
 		A2BAE1E1213853F2002D9451 /* PAETileableRemoteBrightness.metal */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.metal; name = PAETileableRemoteBrightness.metal; path = "XPC Service/PAETileableRemoteBrightness.metal"; sourceTree = "<group>"; };
+		F61433742F32573D005D5B3D /* RenderPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderPipeline.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F614336C2F3256A7005D5B3D /* Extensions */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Extensions; sourceTree = "<group>"; };
+		F61433702F3256C8005D5B3D /* Model */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Model; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		A2AAD4BD2135F6D000B27138 /* Frameworks */ = {
@@ -177,6 +184,9 @@
 		A2AAD4FB2135F6D000B27138 /* Plugin */ = {
 			isa = PBXGroup;
 			children = (
+				F61433742F32573D005D5B3D /* RenderPipeline.swift */,
+				F61433702F3256C8005D5B3D /* Model */,
+				F614336C2F3256A7005D5B3D /* Extensions */,
 				A2AAD56121360B8200B27138 /* FxBrightnessPlugIn.swift */,
 				A2BAE1DE213752E4002D9451 /* FxMTLDeviceCache.swift */,
 				A2BAE1E1213853F2002D9451 /* PAETileableRemoteBrightness.metal */,
@@ -226,6 +236,10 @@
 			buildRules = (
 			);
 			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F614336C2F3256A7005D5B3D /* Extensions */,
+				F61433702F3256C8005D5B3D /* Model */,
 			);
 			name = "XPC Service";
 			productName = "XPC Service";
@@ -330,6 +344,7 @@
 				A2BAE1E2213853F2002D9451 /* PAETileableRemoteBrightness.metal in Sources */,
 				A2BAE1DD21373F4E002D9451 /* main.swift in Sources */,
 				A2BAE1DB21373A56002D9451 /* FxBrightnessPlugIn.swift in Sources */,
+				F61433752F325741005D5B3D /* RenderPipeline.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
